@@ -1,0 +1,35 @@
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;font-family:system-ui,sans-serif;background:#f4f5f7;color:#1f2430}
+.header{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;padding:10px 16px;background:#1f2430;color:#fff}
+.logo{margin:0;font-size:20px;cursor:pointer}
+nav{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+button{font:inherit;padding:8px 12px;border:0;border-radius:6px;background:#3b6cf6;color:#fff;cursor:pointer}
+button:disabled{opacity:.6;cursor:default}
+main{max-width:1100px;margin:0 auto;padding:16px}
+input,select,textarea{font:inherit;padding:8px;border:1px solid #c5cad3;border-radius:6px;width:100%}
+.controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:16px}
+.controls input{flex:2 1 200px;width:auto}
+.controls select{flex:1 1 160px;width:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px}
+.card{background:#fff;border-radius:10px;padding:12px;cursor:pointer;display:flex;flex-direction:column;gap:6px;box-shadow:0 1px 4px #0002}
+.card h3,.card p{margin:0}
+.card h3{font-size:16px}
+.card img,.noimg{width:100%;aspect-ratio:1;object-fit:contain;background:#eef0f4;border-radius:8px}
+.noimg{display:grid;place-items:center;color:#777}
+.price{font-weight:700}
+.fav{background:#e8ecf4;color:#1f2430;margin-top:auto}
+.fav.active{background:#ffd54a}
+.state{text-align:center;padding:24px}
+.state.error,.form-error,.field-error{color:#c62828}
+.spinner{display:inline-block;width:16px;height:16px;border:3px solid #c5cad3;border-top-color:#3b6cf6;border-radius:50%;animation:spin .8s linear infinite;vertical-align:middle}
+@keyframes spin{to{transform:rotate(360deg)}}
+.modal{position:fixed;inset:0;background:#0007;display:grid;place-items:center;padding:12px;overflow:auto}
+.modal-box{background:#fff;border-radius:10px;padding:16px;max-width:520px;width:100%;max-height:90vh;overflow:auto;display:flex;flex-direction:column;gap:8px}
+.modal-box h2,.modal-box p,.modal-box ul{margin:0}
+.modal-box img{max-height:240px;object-fit:contain}
+.form{max-width:420px;display:flex;flex-direction:column;gap:6px}
+.form label{font-weight:600;margin-top:6px}
+.field-error{min-height:1em;font-size:14px}
+.avatar{width:28px;height:28px;border-radius:50%;vertical-align:middle;margin-right:6px}
+@media(max-width:400px){.grid{grid-template-columns:1fr 1fr;gap:8px}.header{padding:8px}}
