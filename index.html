@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Магазин</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="header">
+<h1 class="logo" data-nav="list">Магазин</h1>
+<nav>
+<button data-nav="list">Каталог</button>
+<button data-nav="favorites">Избранное: <span id="fav-count">0</span></button>
+<button data-nav="create">Добавить товар</button>
+<span id="user"></span>
+<button id="login-btn" data-nav="login">Войти</button>
+<button id="logout-btn" hidden>Выйти</button>
+</nav>
+</header>
+<main id="app"></main>
+<div id="modal" class="modal" hidden></div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
